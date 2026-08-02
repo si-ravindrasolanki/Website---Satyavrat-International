@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Products — Satyavrat International | India's Finest Produce Exported Globally</title>
+<meta name="description" content="Explore Satyavrat International's full export range — Makhana, Coffee, Cashew, Spices, Spice Oleoresins & Oils, and Superfoods & Botanicals — sourced and processed for global buyers.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@200;300;400;500;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#0a1628;
+  --navy2:#0d2244;
+  --navy3:#1a3a6b;
+  --gold:#C9A84C;
+  --gold-lt:#E2C47A;
+  --gold-dk:#9A7A32;
+  --white:#ffffff;
+  --cream:#FAF7F2;
+  --off:#F4F1EB;
+  --text:#4a4a4a;
+  --text-lt:#7a7a7a;
+  --desc:#333333;
+  --navy-text:rgba(250,247,242,0.7);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--white);color:var(--text);overflow-x:hidden}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:500;padding:0 60px;height:108px;display:flex;align-items:center;justify-content:space-between;background:rgba(10,22,40,.97);backdrop-filter:blur(16px);border-bottom:1px solid rgba(201,168,76,.1);transition:background .4s}
+.nav-brand{display:flex;align-items:center;gap:20px}
+.nav-logo-placeholder{width:78px;height:78px;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:.55rem;letter-spacing:.1em;color:rgba(201,168,76,.6);text-transform:uppercase;text-align:center;line-height:1.3;flex-shrink:0}
+img.nav-logo-placeholder{object-fit:contain}
+.nav-name-wrap{display:flex;flex-direction:column}
+.nav-name{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--white);letter-spacing:.06em;line-height:1}
+.nav-name span{color:var(--white)}
+.nav-tagline{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--white);margin-top:3px}
+.nav-links{display:flex;align-items:center;gap:8px;list-style:none}
+.nav-links>li{position:relative}
+.nav-links>li>a{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--white);text-decoration:none;padding:8px 16px;display:flex;align-items:center;gap:6px;transition:color .3s;white-space:nowrap}
+.nav-links>li>a:hover,.nav-links>li>a.active{color:var(--gold)}
+.nav-links>li>a .arr{font-size:.6rem;transition:transform .3s}
+.nav-links>li:hover>a .arr{transform:rotate(180deg)}
+.nav-cta{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;border:1px solid var(--gold-dk);color:var(--gold);padding:10px 24px;text-decoration:none;transition:all .35s;white-space:nowrap}
+.nav-cta:hover{background:var(--gold);color:var(--navy)}
+.nav-hamburger{display:none}
+
+.dropdown{position:absolute;top:calc(100% + 8px);left:0;background:rgba(10,22,40,.98);border:1px solid rgba(201,168,76,.15);min-width:260px;opacity:0;visibility:hidden;transform:translateY(-8px);transition:all .3s;z-index:600;backdrop-filter:blur(16px)}
+.nav-links>li:hover .dropdown{opacity:1;visibility:visible;transform:translateY(0)}
+.dropdown a{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--navy-text);text-decoration:none;transition:background .25s,color .25s;border-bottom:1px solid rgba(201,168,76,.06)}
+.dropdown a:last-child{border-bottom:none}
+.dropdown a:hover{background:rgba(201,168,76,.08);color:var(--gold)}
+.dropdown a .sub-arr{font-size:.6rem;opacity:.5}
+.has-sub{position:relative}
+.sub-dropdown{position:absolute;left:100%;top:0;background:rgba(10,22,40,.98);border:1px solid rgba(201,168,76,.15);min-width:220px;opacity:0;visibility:hidden;transform:translateX(-8px);transition:all .3s;z-index:700;backdrop-filter:blur(16px)}
+.has-sub:hover .sub-dropdown{opacity:1;visibility:visible;transform:translateX(0)}
+.sub-dropdown a{padding:11px 20px;font-size:.68rem}
+
+/* PAGE HERO */
+.pg-hero{position:relative;min-height:max(44vh,400px);padding-top:108px;display:flex;align-items:flex-end;overflow:hidden;background:var(--navy);box-sizing:border-box}
+.pg-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.4) saturate(.85)}
+.pg-hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(10,22,40,1) 0%,rgba(10,22,40,.55) 55%,rgba(10,22,40,.25) 100%)}
+.pg-hero-content{position:relative;z-index:2;padding:0 60px 64px;max-width:900px}
+.pg-breadcrumb{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--navy-text);margin-bottom:20px}
+.pg-breadcrumb a{color:var(--navy-text);text-decoration:none;transition:color .3s}
+.pg-breadcrumb a:hover{color:var(--gold)}
+.pg-hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.4rem,4.8vw,4rem);font-weight:300;line-height:1.1;color:var(--white);margin-bottom:18px}
+.pg-hero-title em{font-style:normal;font-weight:700;color:var(--white)}
+.pg-hero-sub{font-family:'Poppins',sans-serif;font-size:.92rem;font-weight:300;color:var(--navy-text);line-height:1.85;max-width:640px}
+
+/* SECTION COMMONS */
+.section{padding:90px 60px}
+.sec-tag{font-size:.62rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.sec-tag::before{content:'';width:28px;height:1px;background:var(--gold)}
+
+/* CATALOG — every category visible together, side by side.
+   Column headers reuse the bold pill look; sub-products are clearly clickable cards. */
+.catalog-section{padding:44px 60px 90px;max-width:1500px;margin:0 auto}
+.catalog-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;align-items:start}
+.cat-col{min-width:0}
+.cat-col-head{display:block;text-align:center;background:var(--navy);color:var(--gold-lt);font-family:'Outfit',sans-serif;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:14px 12px;border-radius:4px;margin-bottom:14px;line-height:1.3}
+.cat-col-list{display:flex;flex-direction:column;gap:10px}
+.cat-item{display:block;text-decoration:none;background:var(--white);border:1px solid rgba(10,22,40,.1);border-radius:6px;padding:14px 14px;transition:all .2s;box-shadow:0 1px 2px rgba(10,22,40,.04)}
+.cat-item:hover{border-color:var(--gold);box-shadow:0 6px 16px rgba(10,22,40,.12);transform:translateY(-2px)}
+.cat-item-name{display:flex;align-items:center;justify-content:space-between;gap:6px;font-family:'Poppins',sans-serif;font-size:.95rem;font-weight:700;color:var(--navy);line-height:1.3}
+.cat-item-name::after{content:'→';color:var(--gold-dk);font-weight:600;flex-shrink:0;transition:transform .2s}
+.cat-item:hover .cat-item-name::after{transform:translateX(3px)}
+.cat-item-desc{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-family:'Poppins',sans-serif;font-size:.8rem;font-weight:400;color:var(--desc);line-height:1.5;margin-top:6px}
+.cat-col-single .cat-item-desc{-webkit-line-clamp:5}
+
+/* CUSTOM CTA BANNER */
+.custom-cta{background:var(--navy);padding:70px 60px;text-align:center;position:relative;overflow:hidden}
+.custom-cta::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(201,168,76,.08),transparent 65%)}
+.custom-cta-inner{position:relative;z-index:1;max-width:760px;margin:0 auto}
+.custom-cta-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.6rem,2.8vw,2.4rem);font-weight:300;color:var(--white);margin-bottom:16px;line-height:1.3}
+.custom-cta-title em{font-style:normal;font-weight:700;color:var(--white)}
+.custom-cta-body{font-family:'Poppins',sans-serif;font-size:.88rem;font-weight:300;color:var(--navy-text);line-height:1.85;margin-bottom:32px}
+.custom-cta-btn{display:inline-block;background:var(--gold);color:var(--navy);padding:15px 40px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;font-weight:500;transition:all .35s}
+.custom-cta-btn:hover{background:var(--gold-lt)}
+
+/* LEAD FORM (shared) */
+#contact{background:var(--navy);padding:100px 60px}
+.contact-inner{max-width:820px;margin:0 auto}
+.contact-header{text-align:center;margin-bottom:32px}
+.contact-title{font-family:'Cormorant Garamond',serif;font-size:clamp(1.8rem,3vw,2.8rem);font-weight:300;color:var(--white);margin-bottom:8px}
+.contact-title em{font-style:normal;font-weight:700;color:var(--white)}
+.contact-sub{font-family:'Poppins',sans-serif;font-size:.85rem;font-weight:300;color:var(--navy-text);line-height:1.7}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-group{display:flex;flex-direction:column;gap:8px}
+.form-group.full{grid-column:1/-1}
+.form-label{font-size:.62rem;letter-spacing:.25em;text-transform:uppercase;color:var(--navy-text)}
+.form-label span{color:var(--gold);margin-left:2px}
+.form-input{background:rgba(255,255,255,.05);border:1px solid rgba(201,168,76,.2);color:var(--cream);padding:11px 16px;font-family:'Outfit',sans-serif;font-size:.86rem;font-weight:300;outline:none;transition:border-color .3s,background .3s;width:100%}
+.form-input:focus{border-color:rgba(201,168,76,.55);background:rgba(255,255,255,.07)}
+.form-input::placeholder{color:rgba(201,168,76,.3)}
+textarea.form-input{resize:none;height:120px}
+.phone-row{display:grid;grid-template-columns:160px 1fr;gap:12px}
+select.form-input{cursor:pointer}
+select.form-input option{background:#0a1628;color:var(--cream)}
+.form-submit{width:100%;background:var(--gold);color:var(--navy);border:none;padding:15px;font-family:'Outfit',sans-serif;font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;font-weight:600;cursor:pointer;transition:all .35s;margin-top:4px;position:relative;overflow:hidden}
+.form-submit::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.15);transform:translateX(-100%);transition:transform .4s}
+.form-submit:hover{background:var(--gold-lt)}
+.form-submit:hover::after{transform:translateX(0)}
+.cc-wrap{position:relative;width:100%}
+.cc-search{width:100%;background:rgba(255,255,255,.05);border:1px solid rgba(201,168,76,.2);color:var(--cream);padding:14px 12px;font-family:'Outfit',sans-serif;font-size:.82rem;outline:none;cursor:pointer;transition:border-color .3s;box-sizing:border-box}
+.cc-search:focus{border-color:rgba(201,168,76,.55);background:rgba(255,255,255,.07)}
+.cc-dropdown{position:absolute;top:100%;left:0;right:0;background:#0d2244;border:1px solid rgba(201,168,76,.25);max-height:200px;overflow-y:auto;z-index:300;display:none;scrollbar-width:thin}
+.cc-dropdown.open{display:block}
+.cc-option{padding:10px 14px;font-size:.8rem;color:var(--cream);cursor:pointer;transition:background .2s;border-bottom:1px solid rgba(201,168,76,.06)}
+.cc-option:hover{background:rgba(201,168,76,.12);color:var(--gold)}
+
+/* FOOTER */
+footer{background:#060f1c;padding:64px 60px 32px;border-top:1px solid rgba(201,168,76,.1)}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;margin-bottom:56px}
+.footer-brand .nav-name{font-size:1.35rem;margin-bottom:6px;display:block}
+.footer-col h4{font-size:.85rem;letter-spacing:.25em;text-transform:uppercase;color:#fff;margin-bottom:20px;font-weight:600}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-col ul li a{font-family:'Poppins',sans-serif;font-weight:300;font-size:.92rem;color:#fff;text-decoration:none;transition:color .3s}
+.footer-col ul li a:hover{color:var(--gold)}
+.footer-bottom{border-top:1px solid rgba(201,168,76,.08);padding-top:28px;display:flex;justify-content:space-between;align-items:center}
+.footer-copy{font-family:'Poppins',sans-serif;font-weight:300;font-size:.8rem;color:#fff;letter-spacing:.05em}
+.footer-social{display:flex;align-items:center}
+.footer-social a{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-size:1rem;transition:color .3s}
+.footer-social a:hover{color:var(--gold)}
+.footer-social svg{width:22px;height:22px;flex-shrink:0}
+
+.rev{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.rev.show{opacity:1;transform:translateY(0)}
+
+@media(max-width:1300px){
+  .catalog-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:1024px){
+  nav{padding:0 32px}
+  .pg-hero-content,.catalog-section,.custom-cta,#contact,footer{padding-left:32px;padding-right:32px}
+  .footer-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:860px){
+  .catalog-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .catalog-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  nav{padding:0 20px;height:64px}
+  .nav-links,.nav-cta{display:none}
+  .nav-hamburger{display:flex;flex-direction:column;gap:5px;cursor:pointer;padding:8px;background:none;border:none}
+  .nav-hamburger span{display:block;width:22px;height:2px;background:var(--gold);border-radius:2px;transition:all .3s}
+  .nav-hamburger.open span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+  .nav-hamburger.open span:nth-child(2){opacity:0}
+  .nav-hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+  .mobile-menu{display:none;position:fixed;inset:64px 0 0;background:rgba(10,22,40,.98);z-index:499;flex-direction:column;align-items:center;justify-content:center;gap:32px;backdrop-filter:blur(16px)}
+  .mobile-menu.open{display:flex}
+  .mobile-menu a{font-size:1.1rem;letter-spacing:.18em;text-transform:uppercase;color:var(--navy-text);text-decoration:none;transition:color .3s}
+  .mobile-menu a:hover{color:var(--gold)}
+  .mobile-menu .m-cta{border:1px solid var(--gold);color:var(--gold);padding:14px 36px;font-size:.75rem;margin-top:8px}
+  .pg-hero{padding-top:64px;min-height:max(46vh,340px)}
+  .pg-hero-content{padding:0 20px 40px}
+  .form-grid{grid-template-columns:1fr}
+  .phone-row{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column;gap:10px;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="index" style="text-decoration:none">
+    <div class="nav-brand">
+      <div class="nav-logo-placeholder">
+        <img src="logo blue bg.png" alt="Satyavrat International Logo" class="nav-logo-placeholder">
+      </div>
+      <div class="nav-name-wrap">
+        <span class="nav-name">Satyavrat <span>International</span></span>
+        <span class="nav-tagline">Delivering India's Finest Produce Across the Globe</span>
+      </div>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="about">About Us</a></li>
+    <li>
+      <a href="products" class="active">Products <span class="arr">▾</span></a>
+      <div class="dropdown">
+        <a href="product?id=makhana">Indian Fox Nuts / Makhana / Lily Seeds</a>
+        <a href="product?id=coffee">Coffee</a>
+        <a href="product?id=cashew">Cashew</a>
+        <a href="products#spices" class="has-sub">
+          Spices <span class="sub-arr">›</span>
+          <div class="sub-dropdown">
+            <a href="product?id=turmeric">Turmeric</a>
+            <a href="product?id=cumin">Cumin</a>
+            <a href="product?id=cardamom">Cardamom</a>
+            <a href="product?id=black-pepper">Black Pepper</a>
+            <a href="product?id=coriander">Coriander</a>
+            <a href="product?id=red-chilli">Red Chilli</a>
+          </div>
+        </a>
+        <a href="products#oleoresins" class="has-sub">
+          Spice Oleoresins & Oils <span class="sub-arr">›</span>
+          <div class="sub-dropdown">
+            <a href="product?id=turmeric-oleoresin">Turmeric Oleoresin</a>
+            <a href="product?id=paprika-oleoresin">Paprika Oleoresin</a>
+            <a href="product?id=black-pepper-oil">Black Pepper Oil</a>
+            <a href="product?id=cardamom-oil">Cardamom Oil</a>
+            <a href="product?id=ginger-oleoresin">Ginger Oleoresin</a>
+          </div>
+        </a>
+        <a href="products#superfoods" class="has-sub">
+          Moringa, Ashwagandha & More <span class="sub-arr">›</span>
+          <div class="sub-dropdown">
+            <a href="product?id=moringa-powder">Moringa Powder</a>
+            <a href="product?id=ashwagandha-extract">Ashwagandha Extract</a>
+            <a href="product?id=amla-powder">Amla Powder</a>
+            <a href="product?id=turmeric-powder-superfood">Turmeric Powder (Superfood)</a>
+            <a href="product?id=neem-powder">Neem Powder</a>
+          </div>
+        </a>
+      </div>
+    </li>
+    <li><a href="certifications">Certifications</a></li>
+    <li><a href="contact">Contact Us</a></li>
+  </ul>
+  <a href="contact" class="nav-cta">Get a Quote</a>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="about" class="m-link">About Us</a>
+  <a href="products" class="m-link">Products</a>
+  <a href="certifications" class="m-link">Certifications</a>
+  <a href="contact" class="m-link">Contact Us</a>
+  <a href="contact" class="m-cta m-link">Get a Quote</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="pg-hero">
+  <img class="pg-hero-img" src="https://images.unsplash.com/photo-1716816211590-c15a328a5ff0?w=1600&q=75" alt="Indian spices and produce">
+  <div class="pg-hero-overlay"></div>
+  <div class="pg-hero-content">
+    <div class="pg-breadcrumb"><a href="index">Home</a> / Products</div>
+    <h1 class="pg-hero-title">Our Complete <em>Product Range</em></h1>
+    <p class="pg-hero-sub">From wetland-grown Makhana to shade-grown coffee, hand-graded cashews, single-origin spices, concentrated oleoresins and botanical superfoods — every product is sourced, sorted and packed for bulk export, with specifications built around your requirement.</p>
+  </div>
+</section>
+
+<!-- CATALOG — every category, side by side, on one screen -->
+<div class="catalog-section">
+  <div class="catalog-grid" id="catalogGrid">
+    <!-- populated by JS -->
+  </div>
+</div>
+
+<!-- CUSTOM REQUIREMENT CTA -->
+<section class="custom-cta">
+  <div class="custom-cta-inner rev">
+    <h2 class="custom-cta-title">Don't See Exactly What <em>You Need?</em></h2>
+    <p class="custom-cta-body">Our catalogue reflects what we regularly export — but sourcing is what we do best. Grades, moisture and purity levels, packaging formats, and private labelling can all be built around your market's requirement. If you have a specific specification in mind, tell us — we're flexible, and we'd rather work out a fit than turn away a good buyer.</p>
+    <a href="contact" class="custom-cta-btn">Share Your Requirement →</a>
+  </div>
+</section>
+
+<!-- CONTACT / LEAD FORM -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="contact-header rev">
+      <div class="sec-tag" style="justify-content:center"><span style="width:28px;height:1px;background:var(--gold);display:block"></span>Get In Touch</div>
+      <h2 class="contact-title">Let's Talk <em>Business</em></h2>
+      <p class="contact-sub" style="max-width:520px;margin:0 auto 32px">Whether you're looking for a reliable supply partner or have a specific requirement in mind, we'd love to hear from you.</p>
+    </div>
+    <form class="form-grid rev" onsubmit="handleFormSubmit(event)" autocomplete="on">
+      <div class="form-group">
+        <label class="form-label">Full Name <span>*</span></label>
+        <input type="text" class="form-input" placeholder="Your Full Name" required autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Company Name <span>*</span></label>
+        <input type="text" class="form-input" placeholder="Your Company" required autocomplete="organization">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Email Address <span>*</span></label>
+        <input type="email" class="form-input" placeholder="your@email.com" required autocomplete="email">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Mobile Number <span>*</span></label>
+        <div class="phone-row">
+          <div class="cc-wrap">
+            <input type="text" class="cc-search" id="ccInput" placeholder="🇮🇳 +91 India" autocomplete="off" readonly>
+            <input type="hidden" id="ccValue" value="+91">
+            <div class="cc-dropdown" id="ccDropdown"></div>
+          </div>
+          <input type="tel" class="form-input" placeholder="Mobile Number" required autocomplete="tel-national">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Country <span>*</span></label>
+        <select class="form-input" required autocomplete="country-name">
+          <option value="" disabled selected>Select Your Country</option>
+          <option>India</option><option>United States</option><option>United Kingdom</option>
+          <option>Germany</option><option>France</option><option>Italy</option>
+          <option>Spain</option><option>Netherlands</option><option>Canada</option>
+          <option>Australia</option><option>New Zealand</option><option>UAE</option>
+          <option>Saudi Arabia</option><option>Qatar</option><option>Kuwait</option>
+          <option>Bahrain</option><option>Oman</option><option>Singapore</option>
+          <option>Malaysia</option><option>Thailand</option><option>Indonesia</option>
+          <option>Philippines</option><option>Japan</option><option>South Korea</option>
+          <option>China</option><option>South Africa</option><option>Nigeria</option>
+          <option>Egypt</option><option>Brazil</option><option>Mexico</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Product Interest <span>*</span></label>
+        <select class="form-input" id="productInterest" required>
+          <option value="" disabled selected>Select a Product Category</option>
+          <option>Indian Fox Nuts / Makhana / Lily Seeds</option>
+          <option>Coffee</option>
+          <option>Cashew</option>
+          <option>Spices</option>
+          <option>Spice Oleoresins & Oils</option>
+          <option>Moringa, Ashwagandha & Superfoods</option>
+          <option>Multiple Products</option>
+          <option>Other / Not Listed</option>
+        </select>
+      </div>
+      <div class="form-group full">
+        <label class="form-label">Message / Requirement <span>*</span></label>
+        <textarea class="form-input" placeholder="Tell us about your requirements, quantities, or any questions..." maxlength="1000" required></textarea>
+      </div>
+      <div class="form-group full">
+        <button type="submit" class="form-submit" id="formSubmitBtn">Send Enquiry →</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-brand" style="display:flex;align-items:center;gap:16px;margin-bottom:6px">
+        <div class="nav-logo-placeholder" style="width:56px;height:56px">
+          <img src="logo blue bg.png" alt="Satyavrat International Logo" class="nav-logo-placeholder" style="width:56px;height:56px">
+        </div>
+        <div class="nav-name-wrap">
+          <span class="nav-name" style="font-size:1.4rem">Satyavrat <span>International</span></span>
+          <span class="nav-tagline">Delivering India's Finest Produce Across the Globe</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="product?id=makhana">Indian Fox Nuts / Makhana</a></li>
+        <li><a href="product?id=coffee">Coffee</a></li>
+        <li><a href="product?id=cashew">Cashew</a></li>
+        <li><a href="products#spices">Spices</a></li>
+        <li><a href="products#oleoresins">Spice Oleoresins & Oils</a></li>
+        <li><a href="products#superfoods">Superfoods & Botanicals</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="about">Our Story</a></li>
+        <li><a href="index#why">Why Choose Us</a></li>
+        <li><a href="certifications">Certifications</a></li>
+        <li><a href="index#faq">FAQs</a></li>
+        <li><a href="contact">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="#">Mumbai, India</a></li>
+        <li><a href="mailto:satyavratinternational@gmail.com">satyavratinternational@gmail.com</a></li>
+        <li><a href="#">+91 XXXXX XXXXX</a></li>
+        <li>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/company/REPLACE-WITH-YOUR-LINKEDIN-URL" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.86 0-2.15 1.45-2.15 2.94v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </li>
+        <li>
+          <div class="footer-social">
+            <a href="https://wa.me/91REPLACE-WITH-YOUR-NUMBER" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.87-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.24-.46-2.37-1.48-.87-.78-1.47-1.74-1.64-2.04-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.63-.92-2.23-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.01-1.04 2.47s1.06 2.87 1.21 3.07c.15.2 2.09 3.2 5.08 4.48.71.31 1.26.49 1.69.63.71.22 1.35.19 1.86.12.57-.09 1.75-.71 2-1.4.25-.68.25-1.27.17-1.4-.07-.12-.27-.2-.57-.35zM12.02 2.5c-5.24 0-9.5 4.26-9.5 9.5 0 1.67.44 3.3 1.27 4.73L2.5 21.5l4.9-1.28a9.47 9.47 0 0 0 4.62 1.18h.01c5.24 0 9.5-4.26 9.5-9.5s-4.26-9.4-9.51-9.4zm0 17.36h-.01a7.83 7.83 0 0 1-4-1.09l-.29-.17-2.98.78.79-2.9-.19-.3a7.83 7.83 0 0 1-1.2-4.18c0-4.33 3.53-7.86 7.87-7.86 2.1 0 4.07.82 5.56 2.31a7.8 7.8 0 0 1 2.3 5.56c0 4.34-3.53 7.85-7.85 7.85z"/></svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </li>
+        <li>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/REPLACE-WITH-YOUR-HANDLE" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.05.41 2.23.06 1.27.07 1.64.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38a3.7 3.7 0 0 1-1.38.9c-.42.16-1.05.36-2.23.41-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.05-.41-2.23-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.18-.46.39-.79.74-1.13.34-.35.67-.56 1.13-.74.35-.14.87-.3 1.83-.34 1.24-.06 1.6-.07 4.74-.07zm0 2.16c-3.14 0-3.5.01-4.74.07-.96.04-1.48.2-1.83.34-.46.18-.79.39-1.13.74-.35.34-.56.67-.74 1.13-.14.35-.3.87-.34 1.83-.06 1.24-.07 1.6-.07 4.74s.01 3.5.07 4.74c.04.96.2 1.48.34 1.83.18.46.39.79.74 1.13.34.35.67.56 1.13.74.35.14.87.3 1.83.34 1.24.06 1.6.07 4.74.07s3.5-.01 4.74-.07c.96-.04 1.48-.2 1.83-.34.46-.18.79-.39 1.13-.74.35-.34.56-.67.74-1.13.14-.35.3-.87.34-1.83.06-1.24.07-1.6.07-4.74s-.01-3.5-.07-4.74c-.04-.96-.2-1.48-.34-1.83a2.99 2.99 0 0 0-.74-1.13 2.99 2.99 0 0 0-1.13-.74c-.35-.14-.87-.3-1.83-.34-1.24-.06-1.6-.07-4.74-.07zm0 3.68a4 4 0 1 1 0 8 4 4 0 0 1 0-8zm0 6.6a2.6 2.6 0 1 0 0-5.2 2.6 2.6 0 0 0 0 5.2zm5.09-6.76a.94.94 0 1 1-1.87 0 .94.94 0 0 1 1.87 0z"/></svg>
+              <span>Instagram</span>
+            </a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2026 Satyavrat International. All rights reserved.</span>
+  </div>
+</footer>
+
+<script>
+// PRODUCT CATALOG DATA — grouped by category, kept in sync with product.html
+const CATALOG = [
+  {
+    key:'agri', anchor:'agri', title:'Agri & Food',
+    img:'https://images.unsplash.com/photo-1710421576768-ff985fa63b60?w=700&q=75',
+    items:[
+      {id:'makhana', name:'Indian Fox Nuts / Makhana / Lily Seeds', desc:'Hand-sorted, wetland-grown popped lily seeds from Bihar, sized and graded for retail and bulk export.'}
+    ]
+  },
+  {
+    key:'coffee', anchor:'coffee', title:'Coffee Beans',
+    img:'https://images.unsplash.com/photo-1753837787691-84a06d715d24?w=700&q=75',
+    items:[
+      {id:'coffee', name:'Coffee', desc:'Shade-grown Arabica and Robusta green beans from the Western Ghats, graded to international export norms.'}
+    ]
+  },
+  {
+    key:'nuts', anchor:'nuts', title:'Dry Fruits & Nuts',
+    img:'https://images.unsplash.com/photo-1723466998040-78d7e2ef6d72?w=700&q=75',
+    items:[
+      {id:'cashew', name:'Cashew', desc:'Whole kernels and pieces graded to Cashew Export Promotion Council standards, from W180 to commercial grades.'}
+    ]
+  },
+  {
+    key:'spices', anchor:'spices', title:'Spices',
+    img:'https://images.unsplash.com/photo-1716816211590-c15a328a5ff0?w=700&q=75',
+    items:[
+      {id:'turmeric', name:'Turmeric', desc:'Whole finger, bulb and powder forms, sourced by curcumin content to match your specification.'},
+      {id:'cumin', name:'Cumin', desc:'Machine-cleaned or hand-picked seed, sortex-graded from the Unjha trade belt.'},
+      {id:'cardamom', name:'Cardamom', desc:'Bold green cardamom from the Kerala hills, size-graded pods, seeds and powder.'},
+      {id:'black-pepper', name:'Black Pepper', desc:'Malabar-origin peppercorns, density-graded (500/550/600 GL), whole or ground.'},
+      {id:'coriander', name:'Coriander', desc:'Eagle and Scooter variety seed, whole, split or ground, sourced across Rajasthan and Gujarat.'},
+      {id:'red-chilli', name:'Red Chilli', desc:'Guntur, Byadgi and Teja varieties across whole, crushed and powder forms, by heat and colour.'}
+    ]
+  },
+  {
+    key:'oleoresins', anchor:'oleoresins', title:'Spice Oleoresins & Oils',
+    img:'https://images.unsplash.com/photo-1602928261664-bfcf023fbc23?w=700&q=75',
+    items:[
+      {id:'turmeric-oleoresin', name:'Turmeric Oleoresin', desc:'Solvent-extracted, standardised curcuminoid content built to your food, pharma or cosmetic application.'},
+      {id:'paprika-oleoresin', name:'Paprika Oleoresin', desc:'Colour-standardised extract (ASTA units) for natural food colouring applications.'},
+      {id:'black-pepper-oil', name:'Black Pepper Oil / Oleoresin', desc:'Steam-distilled oil and standardised oleoresin from Malabar black pepper.'},
+      {id:'cardamom-oil', name:'Cardamom Oil', desc:'Steam-distilled 100% natural essential oil from Kerala green cardamom.'},
+      {id:'ginger-oleoresin', name:'Ginger Oleoresin', desc:'Solvent-extracted, pungency-standardised oleoresin from select Indian ginger.'}
+    ]
+  },
+  {
+    key:'superfoods', anchor:'superfoods', title:'Superfoods & Botanicals',
+    img:'https://images.unsplash.com/photo-1771643033515-0028fd03b708?w=700&q=75',
+    items:[
+      {id:'moringa-powder', name:'Moringa Powder', desc:'Sun/shade-dried leaf, milled and sieved to your required mesh size.'},
+      {id:'ashwagandha-extract', name:'Ashwagandha Extract', desc:'Root powder and withanolide-standardised extract for nutraceutical formulation.'},
+      {id:'amla-powder', name:'Amla Powder', desc:'Sun-dried Indian gooseberry, milled fine for nutraceutical and food use.'},
+      {id:'turmeric-powder-superfood', name:'Turmeric Powder (Superfood)', desc:'Higher curcumin lots, double-polished and fine-milled for the wellness market.'},
+      {id:'neem-powder', name:'Neem Powder', desc:'Shade-dried leaf powder, milled and sieved for herbal and agri applications.'}
+    ]
+  }
+];
+
+const grid = document.getElementById('catalogGrid');
+CATALOG.forEach(group => {
+  const col = document.createElement('div');
+  col.className = 'cat-col' + (group.items.length === 1 ? ' cat-col-single' : '');
+  col.id = group.anchor;
+  col.dataset.cat = group.key;
+  col.innerHTML = `
+    <h2 class="cat-col-head">${group.title}</h2>
+    <div class="cat-col-list">
+      ${group.items.map(item => `
+        <a class="cat-item" href="product?id=${item.id}">
+          <span class="cat-item-name">${item.name}</span>
+          <span class="cat-item-desc">${item.desc}</span>
+        </a>
+      `).join('')}
+    </div>
+  `;
+  grid.appendChild(col);
+});
+
+// NAV SCROLL
+const nav=document.getElementById('mainNav');
+window.addEventListener('scroll',()=>{
+  if(window.scrollY>80){nav.style.background='rgba(10,22,40,0.99)';nav.style.borderBottomColor='rgba(201,168,76,.18)'}
+  else{nav.style.background='rgba(10,22,40,.97)';nav.style.borderBottomColor='rgba(201,168,76,.1)'}
+});
+
+// HAMBURGER
+(function(){
+  var btn=document.getElementById('navHamburger');
+  var menu=document.getElementById('mobileMenu');
+  btn.addEventListener('click',function(){
+    btn.classList.toggle('open');
+    menu.classList.toggle('open');
+    document.body.style.overflow=menu.classList.contains('open')?'hidden':'';
+  });
+  menu.querySelectorAll('.m-link').forEach(function(a){
+    a.addEventListener('click',function(){btn.classList.remove('open');menu.classList.remove('open');document.body.style.overflow=''});
+  });
+})();
+
+// REVEAL
+const revEls=document.querySelectorAll('.rev');
+const revObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');revObs.unobserve(e.target)}})},{threshold:.12});
+revEls.forEach(el=>revObs.observe(el));
+
+// COUNTRY CODE SEARCH
+const ccData=[
+  {code:'+91',flag:'🇮🇳',name:'India'},{code:'+1',flag:'🇺🇸',name:'USA'},
+  {code:'+1',flag:'🇨🇦',name:'Canada'},{code:'+44',flag:'🇬🇧',name:'UK'},
+  {code:'+49',flag:'🇩🇪',name:'Germany'},{code:'+33',flag:'🇫🇷',name:'France'},
+  {code:'+39',flag:'🇮🇹',name:'Italy'},{code:'+34',flag:'🇪🇸',name:'Spain'},
+  {code:'+31',flag:'🇳🇱',name:'Netherlands'},{code:'+61',flag:'🇦🇺',name:'Australia'},
+  {code:'+64',flag:'🇳🇿',name:'New Zealand'},{code:'+971',flag:'🇦🇪',name:'UAE'},
+  {code:'+966',flag:'🇸🇦',name:'Saudi Arabia'},{code:'+974',flag:'🇶🇦',name:'Qatar'},
+  {code:'+965',flag:'🇰🇼',name:'Kuwait'},{code:'+973',flag:'🇧🇭',name:'Bahrain'},
+  {code:'+968',flag:'🇴🇲',name:'Oman'},{code:'+65',flag:'🇸🇬',name:'Singapore'},
+  {code:'+60',flag:'🇲🇾',name:'Malaysia'},{code:'+66',flag:'🇹🇭',name:'Thailand'},
+  {code:'+62',flag:'🇮🇩',name:'Indonesia'},{code:'+63',flag:'🇵🇭',name:'Philippines'},
+  {code:'+81',flag:'🇯🇵',name:'Japan'},{code:'+82',flag:'🇰🇷',name:'South Korea'},
+  {code:'+86',flag:'🇨🇳',name:'China'},{code:'+27',flag:'🇿🇦',name:'South Africa'},
+  {code:'+234',flag:'🇳🇬',name:'Nigeria'},{code:'+20',flag:'🇪🇬',name:'Egypt'},
+  {code:'+55',flag:'🇧🇷',name:'Brazil'},{code:'+52',flag:'🇲🇽',name:'Mexico'}
+];
+const ccInput=document.getElementById('ccInput');
+const ccDropdown=document.getElementById('ccDropdown');
+const ccValue=document.getElementById('ccValue');
+function renderCC(filter){
+  ccDropdown.innerHTML='';
+  const q=filter.toLowerCase().replace('+','').trim();
+  const filtered=ccData.filter(c=>c.name.toLowerCase().includes(q)||c.code.replace('+','').startsWith(q)||c.code.startsWith('+'+q));
+  filtered.forEach(c=>{
+    const div=document.createElement('div');
+    div.className='cc-option';
+    div.textContent=c.flag+' '+c.code+' '+c.name;
+    div.addEventListener('mousedown',e=>{
+      e.preventDefault();
+      ccInput.value=c.flag+' '+c.code+' '+c.name;
+      ccValue.value=c.code;
+      ccDropdown.classList.remove('open');
+      ccInput.readOnly=true;
+    });
+    ccDropdown.appendChild(div);
+  });
+}
+ccInput.addEventListener('click',()=>{ccInput.readOnly=false;ccInput.value='';ccInput.placeholder='Type country or code e.g. 39 or Italy';renderCC('');ccDropdown.classList.add('open')});
+ccInput.addEventListener('input',()=>{renderCC(ccInput.value);ccDropdown.classList.add('open')});
+document.addEventListener('click',e=>{
+  if(!e.target.closest('.cc-wrap')){
+    ccDropdown.classList.remove('open');
+    if(!ccValue.value){ccInput.value='';ccInput.placeholder='🇮🇳 +91 India';ccInput.readOnly=true;}
+  }
+});
+renderCC('');
+
+function handleFormSubmit(e){
+  e.preventDefault();
+  const btn=document.getElementById('formSubmitBtn');
+  btn.textContent="Enquiry Sent ✓ We'll be in touch shortly!";
+  btn.style.background='#2d7a4f';
+  setTimeout(()=>{btn.textContent='Send Enquiry →';btn.style.background='var(--gold)';},4000);
+}
+</script>
+</body>
+</html>
