@@ -1,0 +1,75 @@
+---
+// Shared site navigation + mobile menu.
+// `active` highlights the current section: "about" | "products" | "certifications" | "contact"
+const { active = "" } = Astro.props;
+---
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="/index.html#hero" class="nav-brand" style="text-decoration:none">
+    <div class="nav-logo-placeholder">
+      <img src="/logo blue bg.png" alt="Satyavrat International Logo" class="nav-logo-placeholder">
+    </div>
+    <div class="nav-name-wrap">
+      <span class="nav-name">Satyavrat <span>International</span></span>
+      <span class="nav-tagline">Delivering India's Finest Produce Across the Globe</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="/about.html" class={active === "about" ? "active" : undefined}>About Us</a></li>
+    <li>
+      <a href="/products.html" class={active === "products" ? "active" : undefined}>Products <span class="arr">▾</span></a>
+      <div class="dropdown">
+        <a href="/product.html?id=makhana">Indian Fox Nuts / Makhana / Lily Seeds</a>
+        <a href="/product.html?id=coffee">Coffee</a>
+        <a href="/product.html?id=cashew">Cashew</a>
+        <a href="/products.html#spices" class="has-sub">
+          Spices <span class="sub-arr">›</span>
+          <div class="sub-dropdown">
+            <a href="/product.html?id=turmeric">Turmeric</a>
+            <a href="/product.html?id=cumin">Cumin</a>
+            <a href="/product.html?id=cardamom">Cardamom</a>
+            <a href="/product.html?id=black-pepper">Black Pepper</a>
+            <a href="/product.html?id=coriander">Coriander</a>
+            <a href="/product.html?id=red-chilli">Red Chilli</a>
+          </div>
+        </a>
+        <a href="/products.html#oleoresins" class="has-sub">
+          Spice Oleoresins & Oils <span class="sub-arr">›</span>
+          <div class="sub-dropdown">
+            <a href="/product.html?id=turmeric-oleoresin">Turmeric Oleoresin</a>
+            <a href="/product.html?id=paprika-oleoresin">Paprika Oleoresin</a>
+            <a href="/product.html?id=black-pepper-oil">Black Pepper Oil</a>
+            <a href="/product.html?id=cardamom-oil">Cardamom Oil</a>
+            <a href="/product.html?id=ginger-oleoresin">Ginger Oleoresin</a>
+          </div>
+        </a>
+        <a href="/products.html#superfoods" class="has-sub">
+          Moringa, Ashwagandha & More <span class="sub-arr">›</span>
+          <div class="sub-dropdown">
+            <a href="/product.html?id=moringa-powder">Moringa Powder</a>
+            <a href="/product.html?id=ashwagandha-extract">Ashwagandha Extract</a>
+            <a href="/product.html?id=amla-powder">Amla Powder</a>
+            <a href="/product.html?id=turmeric-powder-superfood">Turmeric Powder (Superfood)</a>
+            <a href="/product.html?id=neem-powder">Neem Powder</a>
+          </div>
+        </a>
+      </div>
+    </li>
+    <li><a href="/certifications.html" class={active === "certifications" ? "active" : undefined}>Certifications</a></li>
+    <li><a href="/contact.html" class={active === "contact" ? "active" : undefined}>Contact Us</a></li>
+  </ul>
+  <a href="/contact.html" class="nav-cta">Get a Quote</a>
+  <button class="nav-hamburger" id="navHamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="/about.html" class="m-link">About Us</a>
+  <a href="/products.html" class="m-link">Products</a>
+  <a href="/certifications.html" class="m-link">Certifications</a>
+  <a href="/contact.html" class="m-link">Contact Us</a>
+  <a href="/contact.html" class="m-cta m-link">Get a Quote</a>
+</div>

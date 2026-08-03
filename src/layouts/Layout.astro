@@ -1,0 +1,31 @@
+---
+import Nav from "../components/Nav.astro";
+import Footer from "../components/Footer.astro";
+
+const {
+  title = "Satyavrat International",
+  description = "Delivering India's Finest Produce Across the Globe.",
+  // Per-page Google Fonts stylesheet href (each page keeps its original type system).
+  fonts = "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Outfit:wght@200;300;400;500;600&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap",
+  // Highlights the current section in the nav: about | products | certifications | contact
+  active = "",
+} = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="pageTitle">{title}</title>
+  <meta id="pageDesc" name="description" content={description} />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href={fonts} rel="stylesheet" />
+</head>
+<body>
+  <Nav active={active} />
+  <slot />
+  <Footer />
+</body>
+</html>

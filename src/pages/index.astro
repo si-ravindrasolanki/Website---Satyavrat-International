@@ -1,0 +1,456 @@
+---
+// Homepage — "Heritage Global" premium redesign (from Stitch design).
+// Standalone document (Tailwind CDN + Playfair/Inter + Material Symbols),
+// wired to the site's real pages and local images.
+const heroImg = "https://lh3.googleusercontent.com/aida-public/AB6AXuAbjvx9b5D26-7_auUJMej7VdsYbb2lknelp659vSVnbRXyMMiblSC45UYrr2NaJUuENqtrES7Y6DFP1RhJCJURTYv5V2bsynm_e_YgPsp-CRF9XFaxJQRmfzCUgAPkZQGkGa8mS8wPBiTSpGOKeULmphsv60S_I_KHiCt5vg_lK9vxBzaHegd0xa25YPt5LO-57THkzywjSooWXMqkaB_-MBMrj4EbCh5x2fWMjuI7H5DRNWhSuRNb";
+const spiceImg = "https://lh3.googleusercontent.com/aida-public/AB6AXuClqL-h6EgzjKKf3j8bzUv2JqfaQ9zidAAGsHK6WA0EllVOLNgiPKWF56GqulUhHLzGZ2cVu02HmPXpGgjue4YIFjl0xU06r4hxD54TwK27-Tel33f2loNJM-dKM1_0X1k0qVYzZd0IJc_WiuFhrtBxR49uaIC50uztuITvQKRwxVdYmv0wvtOH7m3V9w5WvfgsDDJBUtvKbyfTIrf2ld1GRHj2CwmyW8M1sHHfs9P8TxIlANnf2i7D";
+const coffeeImg = "https://lh3.googleusercontent.com/aida-public/AB6AXuBh_Q5ti8jQjAHB4_j29e2yC13UQGyFzV7FvctOBRI4cXV5aYWgmflaWBBSkBThBeuvj2CiCIaWKS6yvQ6STlo-EriYAngHuTgjMEbw43sw-qJxhV8c0F0GQiAkZEGWDwW1K_mbbc5PnOrfk-aFvKYE1O--IoNbVowYzlPKl_3VMRleYw2U1hXLcBKSZXFDHNDU9u7ommSGX7Sg4n6d04KefdCt0V4mlNvkzFlXgz0RjHDTodDQ5Acm";
+---
+
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8" />
+<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+<title>Satyavrat International | Agricultural Exports</title>
+<meta name="description" content="Delivering India's finest produce across the globe — premium agricultural exports curated for the world's most demanding markets." />
+<link href="https://fonts.googleapis.com" rel="preconnect" />
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+<script is:inline src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script is:inline id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "deep-forest": "#1A3C34",
+          "primary-container": "#1a3c34",
+          "tertiary": "#21211e",
+          "surface-variant": "#e3e2e1",
+          "inverse-on-surface": "#f1f1ef",
+          "on-primary-container": "#83a69c",
+          "primary-fixed": "#c5eadf",
+          "surface-dim": "#dadad8",
+          "on-surface-variant": "#414846",
+          "soft-cream": "#FAF7F2",
+          "charcoal-text": "#0A1628",
+          "surface": "#faf9f7",
+          "surface-container-low": "#f4f4f2",
+          "surface-container": "#eeeeec",
+          "surface-container-high": "#e8e8e6",
+          "surface-container-highest": "#e3e2e1",
+          "surface-container-lowest": "#ffffff",
+          "surface-bright": "#faf9f7",
+          "outline": "#717976",
+          "outline-variant": "#c1c8c4",
+          "premium-gold": "#D4AF37",
+          "on-primary": "#ffffff",
+          "primary": "#01261f",
+          "background": "#faf9f7",
+        },
+        borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+        spacing: {
+          "margin-mobile": "20px", "stack-lg": "32px", "stack-sm": "8px",
+          "margin-desktop": "64px", "section-gap": "120px",
+          "container-max": "1280px", "gutter": "24px", "stack-md": "16px",
+        },
+        fontFamily: {
+          "italic-accent": ["Playfair Display"], "label-lg": ["Inter"],
+          "body-md": ["Inter"], "body-lg": ["Inter"],
+          "headline-xl": ["Playfair Display"], "headline-md": ["Playfair Display"],
+          "headline-lg-mobile": ["Playfair Display"], "headline-lg": ["Playfair Display"],
+        },
+        fontSize: {
+          "italic-accent": ["inherit", { fontWeight: "400" }],
+          "label-lg": ["14px", { lineHeight: "1.2", letterSpacing: "0.05em", fontWeight: "600" }],
+          "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+          "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+          "headline-xl": ["48px", { lineHeight: "1.2", letterSpacing: "-0.02em", fontWeight: "700" }],
+          "headline-md": ["28px", { lineHeight: "1.4", fontWeight: "600" }],
+          "headline-lg-mobile": ["32px", { lineHeight: "1.2", fontWeight: "600" }],
+          "headline-lg": ["36px", { lineHeight: "1.3", fontWeight: "600" }],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  .ambient-shadow { box-shadow: 0 10px 40px -10px rgba(26, 60, 52, 0.08); }
+  @keyframes scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+  .animate-scroll { animation: scroll 30s linear infinite; }
+  html { scroll-behavior: smooth; }
+</style>
+</head>
+<body class="bg-surface text-charcoal-text font-body-md text-body-md antialiased selection:bg-premium-gold/30">
+<!-- TopNavBar -->
+<header class="w-full top-0 sticky z-50 bg-surface/80 backdrop-blur-md border-b border-outline-variant/20 shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-[19px] md:text-headline-md font-bold text-deep-forest flex items-center gap-2 hover:opacity-80 transition-opacity" href="/index.html">
+<span class="material-symbols-outlined text-premium-gold" style="font-variation-settings: 'FILL' 1;">eco</span>
+Satyavrat International
+</a>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-premium-gold transition-colors duration-300" href="/products.html">Products</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-premium-gold transition-colors duration-300" href="#heritage">Heritage</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-premium-gold transition-colors duration-300" href="#compliance">Compliance</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-premium-gold transition-colors duration-300" href="#inquiry">Inquiry</a>
+</nav>
+<a class="hidden md:inline-flex bg-deep-forest text-white font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-primary-container hover:-translate-y-0.5 transition-all duration-300 shadow-sm hover:shadow-md" href="#inquiry">
+Get a Quote
+</a>
+<button id="navToggle" aria-label="Open menu" class="md:hidden text-deep-forest p-2 focus:outline-none">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+</div>
+<!-- Mobile menu -->
+<div id="mobileMenu" class="hidden md:hidden border-t border-outline-variant/20 bg-surface px-margin-mobile py-4 flex-col gap-4">
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="/products.html">Products</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="#heritage">Heritage</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="#compliance">Compliance</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant py-1" href="#inquiry">Inquiry</a>
+<a class="bg-deep-forest text-white font-label-lg text-label-lg px-6 py-3 rounded-lg text-center mt-2" href="#inquiry">Get a Quote</a>
+</div>
+</header>
+<main>
+<!-- 1. Premium Hero -->
+<section class="relative w-full h-[92svh] min-h-[600px] md:h-[819px] flex items-center overflow-hidden bg-deep-forest">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-60 mix-blend-overlay" alt="Lush green agricultural plantations at sunrise" src={heroImg} />
+<div class="absolute inset-0 bg-gradient-to-r from-deep-forest/90 via-deep-forest/50 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="max-w-2xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-soft-cream/10 border border-soft-cream/20 text-soft-cream font-label-lg text-label-lg mb-6 backdrop-blur-sm">Premium Agricultural Exports</span>
+<h1 class="font-headline-xl text-headline-lg-mobile md:text-headline-xl text-white mb-stack-lg leading-tight">
+Where Traditional <span class="font-italic-accent text-premium-gold">Indian Roots</span><br />Meet Global Standards
+</h1>
+<p class="font-body-lg text-body-lg text-inverse-on-surface/90 mb-stack-lg max-w-xl">
+From source to shore, delivering excellence in our products that speaks for itself. We curate India's finest produce for the world's most demanding markets.
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-premium-gold text-deep-forest font-label-lg text-label-lg px-8 py-4 rounded-lg hover:bg-white transition-all duration-300 shadow-lg hover:shadow-xl hover:-translate-y-1 text-center" href="#products">
+Explore Products
+</a>
+<a class="border border-white/30 text-white font-label-lg text-label-lg px-8 py-4 rounded-lg hover:bg-white/10 transition-all duration-300 flex items-center justify-center gap-2" href="#heritage">
+Our Story <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. Trust Ticker -->
+<div class="w-full bg-soft-cream border-b border-surface-dim py-4 overflow-hidden relative">
+<div class="flex whitespace-nowrap animate-scroll w-[200%]">
+<div class="flex-1 flex justify-around items-center min-w-full">
+<div class="flex items-center gap-2 text-deep-forest font-label-lg"><span class="material-symbols-outlined text-premium-gold">public</span> Global Reach</div>
+<div class="w-1.5 h-1.5 rounded-full bg-premium-gold/50"></div>
+<div class="flex items-center gap-2 text-deep-forest font-label-lg"><span class="material-symbols-outlined text-premium-gold">workspace_premium</span> Indian Excellence</div>
+<div class="w-1.5 h-1.5 rounded-full bg-premium-gold/50"></div>
+<div class="flex items-center gap-2 text-deep-forest font-label-lg"><span class="material-symbols-outlined text-premium-gold">verified_user</span> Certified Quality</div>
+<div class="w-1.5 h-1.5 rounded-full bg-premium-gold/50"></div>
+<div class="flex items-center gap-2 text-deep-forest font-label-lg"><span class="material-symbols-outlined text-premium-gold">handshake</span> Trusted Partnerships</div>
+</div>
+<div class="flex-1 flex justify-around items-center min-w-full">
+<div class="flex items-center gap-2 text-deep-forest font-label-lg"><span class="material-symbols-outlined text-premium-gold">public</span> Global Reach</div>
+<div class="w-1.5 h-1.5 rounded-full bg-premium-gold/50"></div>
+<div class="flex items-center gap-2 text-deep-forest font-label-lg"><span class="material-symbols-outlined text-premium-gold">workspace_premium</span> Indian Excellence</div>
+<div class="w-1.5 h-1.5 rounded-full bg-premium-gold/50"></div>
+<div class="flex items-center gap-2 text-deep-forest font-label-lg"><span class="material-symbols-outlined text-premium-gold">verified_user</span> Certified Quality</div>
+<div class="w-1.5 h-1.5 rounded-full bg-premium-gold/50"></div>
+<div class="flex items-center gap-2 text-deep-forest font-label-lg"><span class="material-symbols-outlined text-premium-gold">handshake</span> Trusted Partnerships</div>
+</div>
+</div>
+</div>
+<!-- 3. Our Story -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto bg-surface" id="heritage">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden ambient-shadow relative z-10">
+<img class="w-full h-full object-cover" alt="Traditional Indian spices on a dark slate surface" src={spiceImg} />
+</div>
+<div class="absolute -bottom-8 -right-8 md:-bottom-12 md:-right-12 z-20 bg-white p-6 rounded-xl ambient-shadow hidden lg:flex flex-col items-center justify-center border border-soft-cream w-40 h-40">
+<span class="font-headline-md text-headline-md text-premium-gold">25+</span>
+<span class="font-label-lg text-label-lg text-deep-forest text-center mt-2">Countries<br />Globally</span>
+</div>
+<div class="absolute -top-6 -left-6 w-32 h-32 bg-soft-cream rounded-full -z-10 hidden lg:block"></div>
+</div>
+<div class="lg:pl-8">
+<span class="text-premium-gold font-label-lg text-label-lg uppercase tracking-wider mb-4 block">Our Story</span>
+<h2 class="font-headline-md text-headline-lg-mobile md:text-[40px] leading-tight text-deep-forest mb-8">
+We didn't start with a factory.<br />
+We started with <span class="font-italic-accent text-premium-gold">a principle.</span>
+</h2>
+<div class="space-y-6 text-on-surface-variant font-body-lg text-body-lg">
+<p>We knew that India grows some of the finest produce in the world yet too often, what reaches global markets has either passed through too many hands, lost too much of its story, or never made it in a way that it truly deserved.</p>
+<p>That's when we carried something older than any certificate or award, a <strong class="text-deep-forest font-semibold">deep knowledge and experience</strong> about the exports of Indian produce worldwide. We started small, intentionally.</p>
+<blockquote class="pl-6 border-l-2 border-premium-gold py-2 my-8 italic text-deep-forest">
+Satyavrat is a Sanskrit word meaning <strong class="font-semibold">"the one devoted to truth with integrity"</strong> and that's what we stand for.
+</blockquote>
+<p>Every shipment passes through <strong class="text-deep-forest font-semibold">rigorous quality and compliance tests</strong> at different levels before reaching the global markets. We wouldn't ship something we won't stake our reputation on.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Product Catalog -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-soft-cream" id="products">
+<div class="max-w-container-max mx-auto">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<span class="text-premium-gold font-label-lg text-label-lg uppercase tracking-wider mb-4 block">What We Export</span>
+<h2 class="font-headline-md text-headline-lg-mobile md:text-headline-xl text-deep-forest">
+Our <span class="font-italic-accent">Product</span> Range
+</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Makhana -->
+<div class="bg-white rounded-xl overflow-hidden ambient-shadow border border-surface-variant/30 group flex flex-col h-full hover:-translate-y-1 transition-transform duration-300">
+<div class="h-64 relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Premium popped Indian Fox Nuts (Makhana)" src="/makhana.jpg" />
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-deep-forest font-label-lg text-[12px]">Agri &amp; Food</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-headline-md text-[22px] text-deep-forest mb-3">Indian Fox Nuts / Makhana</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-1 mb-6 line-clamp-3">
+Naturally and sustainably harvested, GI Tagged, nutrient-dense popped water lily seeds offering a pristine, plant-based crunch.
+</p>
+<a class="text-premium-gold font-label-lg text-label-lg flex items-center gap-2 hover:gap-3 transition-all" href="/product.html?id=makhana">View Details <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+</div>
+<!-- Coffee -->
+<div class="bg-white rounded-xl overflow-hidden ambient-shadow border border-surface-variant/30 group flex flex-col h-full hover:-translate-y-1 transition-transform duration-300">
+<div class="h-64 relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Roasted premium Arabica coffee beans" src={coffeeImg} />
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-deep-forest font-label-lg text-[12px]">Coffee Beans</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-headline-md text-[22px] text-deep-forest mb-3">Premium Coffee</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-1 mb-6 line-clamp-3">
+Estate grown Arabica and Robusta beans, shade grown in the misty highlands for a balanced, full-bodied profile.
+</p>
+<a class="text-premium-gold font-label-lg text-label-lg flex items-center gap-2 hover:gap-3 transition-all" href="/product.html?id=coffee">View Details <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+</div>
+<!-- Cashew -->
+<div class="bg-white rounded-xl overflow-hidden ambient-shadow border border-surface-variant/30 group flex flex-col h-full hover:-translate-y-1 transition-transform duration-300">
+<div class="h-64 relative overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Premium graded raw cashew kernels" src="/cashew nuts.png" />
+<div class="absolute top-4 left-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full text-deep-forest font-label-lg text-[12px]">Dry fruits &amp; Nuts</div>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="font-headline-md text-[22px] text-deep-forest mb-3">King Cashews</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex-1 mb-6 line-clamp-3">
+King sized Cashew Kernels sourced from India's finest orchards, meticulously graded for a buttery crunch.
+</p>
+<a class="text-premium-gold font-label-lg text-label-lg flex items-center gap-2 hover:gap-3 transition-all" href="/product.html?id=cashew">View Details <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<a class="inline-flex items-center gap-2 bg-deep-forest text-white font-label-lg text-label-lg px-8 py-4 rounded-lg hover:bg-primary-container transition-colors shadow-md" href="#inquiry">
+Enquire Now <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 5. Quality & Compliance -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-deep-forest text-white" id="compliance">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5">
+<span class="text-premium-gold font-label-lg text-label-lg uppercase tracking-wider mb-4 block">Certifications</span>
+<h2 class="font-headline-md text-headline-lg-mobile md:text-[40px] leading-tight mb-6">
+Global Compliance &amp; <span class="font-italic-accent text-premium-gold">Accreditations</span>
+</h2>
+<p class="font-body-lg text-body-lg text-inverse-on-surface/80 mb-8">
+Every certificate we hold is a promise to our clients that what we deliver meets the highest international standards, every single time.
+</p>
+<a class="border border-premium-gold text-premium-gold font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-premium-gold hover:text-deep-forest transition-all inline-block" href="/certifications.html">
+View All Certifications
+</a>
+</div>
+<div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-white/5 border border-white/10 rounded-xl p-6 backdrop-blur-sm flex items-start gap-4 hover:bg-white/10 transition-colors">
+<div class="text-[32px] w-12 h-12 flex items-center justify-center rounded-lg bg-surface/10">🏛️</div>
+<div>
+<h4 class="font-label-lg text-[16px] text-white mb-1">IEC</h4>
+<p class="font-body-md text-[14px] text-white/70">Import Export Code — Govt. of India</p>
+</div>
+</div>
+<div class="bg-white/5 border border-white/10 rounded-xl p-6 backdrop-blur-sm flex items-start gap-4 hover:bg-white/10 transition-colors">
+<div class="text-[32px] w-12 h-12 flex items-center justify-center rounded-lg bg-surface/10">🌾</div>
+<div>
+<h4 class="font-label-lg text-[16px] text-white mb-1">FSSAI</h4>
+<p class="font-body-md text-[14px] text-white/70">Food Safety &amp; Standards Authority</p>
+</div>
+</div>
+<div class="bg-white/5 border border-white/10 rounded-xl p-6 backdrop-blur-sm flex items-start gap-4 hover:bg-white/10 transition-colors">
+<div class="text-[32px] w-12 h-12 flex items-center justify-center rounded-lg bg-surface/10">📦</div>
+<div>
+<h4 class="font-label-lg text-[16px] text-white mb-1">APEDA</h4>
+<p class="font-body-md text-[14px] text-white/70">Agricultural &amp; Processed Food Exports</p>
+</div>
+</div>
+<div class="bg-white/5 border border-white/10 rounded-xl p-6 backdrop-blur-sm flex items-start gap-4 hover:bg-white/10 transition-colors">
+<div class="text-[32px] w-12 h-12 flex items-center justify-center rounded-lg bg-surface/10">🌶️</div>
+<div>
+<h4 class="font-label-lg text-[16px] text-white mb-1">Spice Board RCMC</h4>
+<p class="font-body-md text-[14px] text-white/70">Spices Board India Registration</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Detailed Inquiry Form -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-surface relative overflow-hidden" id="inquiry">
+<div class="max-w-4xl mx-auto bg-white rounded-2xl p-8 md:p-12 ambient-shadow border border-soft-cream relative z-10">
+<div class="text-center mb-10">
+<h2 class="font-headline-md text-headline-lg-mobile md:text-headline-xl text-deep-forest mb-4">
+Let's Talk <span class="font-italic-accent text-premium-gold">Business</span>
+</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+Whether you're looking for a reliable supply partner or have a specific requirement in mind, we'd love to hear from you.
+</p>
+</div>
+<form class="space-y-6" onsubmit="return handleInquiry(event)">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-lg text-label-lg text-deep-forest mb-2">Full Name *</label>
+<input required class="w-full bg-soft-cream border border-deep-forest/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-premium-gold focus:border-transparent outline-none transition-all font-body-md text-deep-forest" placeholder="John Doe" type="text" />
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-deep-forest mb-2">Company Name *</label>
+<input required class="w-full bg-soft-cream border border-deep-forest/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-premium-gold focus:border-transparent outline-none transition-all font-body-md text-deep-forest" placeholder="Global Imports Inc." type="text" />
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-deep-forest mb-2">Email Address *</label>
+<input required class="w-full bg-soft-cream border border-deep-forest/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-premium-gold focus:border-transparent outline-none transition-all font-body-md text-deep-forest" placeholder="john@company.com" type="email" />
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-deep-forest mb-2">Country *</label>
+<select class="w-full bg-soft-cream border border-deep-forest/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-premium-gold focus:border-transparent outline-none transition-all font-body-md text-deep-forest appearance-none">
+<option>United Kingdom</option>
+<option>United States</option>
+<option>Germany</option>
+<option>UAE</option>
+<option>Other</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-deep-forest mb-2">Product Interest *</label>
+<select class="w-full bg-soft-cream border border-deep-forest/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-premium-gold focus:border-transparent outline-none transition-all font-body-md text-deep-forest appearance-none">
+<option>Select a Product Category</option>
+<option>Indian Fox Nuts / Makhana</option>
+<option>Premium Coffee</option>
+<option>Spices &amp; Oleoresins</option>
+</select>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-deep-forest mb-2">Message / Requirement *</label>
+<textarea required class="w-full bg-soft-cream border border-deep-forest/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-premium-gold focus:border-transparent outline-none transition-all font-body-md text-deep-forest resize-none" placeholder="Please detail your quantity and specification requirements..." rows="4"></textarea>
+</div>
+<button id="inquirySubmit" class="w-full bg-deep-forest text-white font-label-lg text-label-lg px-8 py-4 rounded-lg hover:bg-primary-container transition-all shadow-md hover:shadow-lg flex justify-center items-center gap-2" type="submit">
+Check Certifications &amp; Get Quote <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</form>
+</div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] bg-gradient-to-br from-premium-gold/10 to-deep-forest/5 rounded-full blur-[100px] -z-0"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-deep-forest text-inverse-on-surface rounded-t-xl mt-12">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-headline-md text-headline-md text-premium-gold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-premium-gold" style="font-variation-settings: 'FILL' 1;">eco</span>
+Satyavrat
+</div>
+<p class="font-body-md text-body-md text-surface-variant/80 mb-6 max-w-sm">
+Delivering India's Finest Produce Across the Globe with integrity, quality, and sustainable practices.
+</p>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<h4 class="font-label-lg text-label-lg text-white mb-2">Products</h4>
+<a class="font-body-md text-body-md text-surface-variant/80 hover:text-white transition-colors duration-200 inline-block w-fit" href="/product.html?id=makhana">Makhana</a>
+<a class="font-body-md text-body-md text-surface-variant/80 hover:text-white transition-colors duration-200 inline-block w-fit" href="/product.html?id=coffee">Coffee</a>
+<a class="font-body-md text-body-md text-surface-variant/80 hover:text-white transition-colors duration-200 inline-block w-fit" href="/products.html#spices">Spices &amp; Oleoresins</a>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<h4 class="font-label-lg text-label-lg text-white mb-2">Company</h4>
+<a class="font-body-md text-body-md text-surface-variant/80 hover:text-white transition-colors duration-200 inline-block w-fit" href="/about.html">Heritage Story</a>
+<a class="font-body-md text-body-md text-surface-variant/80 hover:text-white transition-colors duration-200 inline-block w-fit" href="/certifications.html">Quality Standards</a>
+</div>
+<div class="col-span-1 flex flex-col gap-4">
+<h4 class="font-label-lg text-label-lg text-white mb-2">Connect</h4>
+<a class="font-body-md text-body-md text-surface-variant/80 hover:text-white transition-colors duration-200 inline-block w-fit" href="/contact.html">Contact Global Sales</a>
+<p class="font-body-md text-body-md text-surface-variant/80 mt-4">
+Mumbai, India<br />
+<a class="hover:text-white transition-colors" href="mailto:satyavratinternational@gmail.com">satyavratinternational@gmail.com</a>
+</p>
+</div>
+</div>
+<div class="border-t border-white/10 px-margin-mobile md:px-margin-desktop py-6 text-center">
+<p class="font-body-md text-body-md text-surface-variant/60">
+© 2026 Satyavrat International. Excellence in Global Agri-Exports.
+</p>
+</div>
+</footer>
+
+<!-- Spacer so content clears the fixed mobile bottom nav -->
+<div class="h-20 md:hidden" aria-hidden="true"></div>
+
+<!-- Mobile bottom navigation -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface/95 backdrop-blur-md border-t border-soft-cream flex justify-around items-center py-2 px-2 z-50 rounded-t-xl shadow-[0_-8px_30px_-12px_rgba(26,60,52,0.25)]">
+<a class="flex flex-col items-center justify-center gap-0.5 text-deep-forest bg-soft-cream rounded-xl py-1.5 px-4" href="/index.html">
+<span class="material-symbols-outlined text-[22px]" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-lg text-[11px]">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 text-on-surface-variant py-1.5 px-4 active:scale-95 transition-transform" href="#products">
+<span class="material-symbols-outlined text-[22px]">eco</span>
+<span class="font-label-lg text-[11px]">Products</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 text-on-surface-variant py-1.5 px-4 active:scale-95 transition-transform" href="#inquiry">
+<span class="material-symbols-outlined text-[22px]">request_quote</span>
+<span class="font-label-lg text-[11px]">Inquiry</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-0.5 text-on-surface-variant py-1.5 px-4 active:scale-95 transition-transform" href="#compliance">
+<span class="material-symbols-outlined text-[22px]">public</span>
+<span class="font-label-lg text-[11px]">Global</span>
+</a>
+</nav>
+
+<script is:inline>
+  // Mobile menu toggle
+  (function () {
+    var btn = document.getElementById("navToggle");
+    var menu = document.getElementById("mobileMenu");
+    if (btn && menu) {
+      btn.addEventListener("click", function () {
+        menu.classList.toggle("hidden");
+        menu.classList.toggle("flex");
+      });
+      menu.querySelectorAll("a").forEach(function (a) {
+        a.addEventListener("click", function () {
+          menu.classList.add("hidden");
+          menu.classList.remove("flex");
+        });
+      });
+    }
+  })();
+
+  // Inquiry form (demo submit)
+  function handleInquiry(e) {
+    e.preventDefault();
+    var btn = document.getElementById("inquirySubmit");
+    btn.textContent = "Enquiry Sent ✓ We'll be in touch shortly!";
+    btn.classList.add("bg-primary-container");
+    setTimeout(function () {
+      btn.innerHTML = 'Check Certifications &amp; Get Quote <span class="material-symbols-outlined">arrow_forward</span>';
+    }, 4000);
+    return false;
+  }
+</script>
+</body>
+</html>
